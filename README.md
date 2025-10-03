@@ -39,11 +39,3 @@ Este projeto é ideal para aprender **boas práticas de programação orientada a ob
    Módulos de alto nível devem **depender de abstrações, e não de implementações concretas**.  
    - Errado: Código de alto nível depende diretamente de uma classe concreta.  
    - Correto: Código depende de uma interface; classes concretas implementam a interface.
-
-Errado: Interface grande com métodos irrelevantes para algumas classes.
-Correto: Interfaces menores e específicas.
-D – Princípio da Inversão de Dependência (DIP)
-Módulos de alto nível devem depender de abstrações, e não de implementações concretas.
-
-Errado: Código de alto nível depende diretamente de uma classe concreta.
-Correto: Código depende de uma interface; classes concretas implementam a interface.
