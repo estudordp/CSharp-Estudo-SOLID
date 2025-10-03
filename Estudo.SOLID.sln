@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35723.152
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "S — Single Responsiblity Principle", "S — Single Responsiblity Principle", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "O — Open-Closed Principle", "O — Open-Closed Principle", "{0EB90F83-231E-4D73-9C2D-2A0BC438B608}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "L — Liskov Substitution Principle", "L — Liskov Substitution Principle", "{E4196500-8FF5-4BBA-8ACC-670DB7DDD402}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "I — Interface Segregation Principle", "I — Interface Segregation Principle", "{4FB28622-F99C-410D-8E06-11067043E0CB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "D — Dependency Inversion Principle", "D — Dependency Inversion Principle", "{F13A59F0-55F1-4DED-B095-8539C676A2A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Principio-da-responsabilidade-unica", "S — Single Responsiblity Principle\Principio-da-responsabilidade-unica\Principio-da-responsabilidade-unica.csproj", "{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Principio-Aberto-Fechado", "O — Open-Closed Principle\Principio-Aberto-Fechado\Principio-Aberto-Fechado.csproj", "{20E74344-5807-4ECE-AA29-2B40942B0BB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Principio-da-substituicao-de-Liskov", "L — Liskov Substitution Principle\Principio-da-substituicao-de-Liskov\Principio-da-substituicao-de-Liskov.csproj", "{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Principio-da-Segregacao-da-Interface", "I — Interface Segregation Principle\Principio-da-Segregacao-da-Interface\Principio-da-Segregacao-da-Interface.csproj", "{DD6FEFE7-7543-412A-B11B-CA74D2D3F547}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Principio-da-Inversao-de-Dependencia", "D — Dependency Inversion Principle\Principio-da-Inversao-de-Dependencia\Principio-da-Inversao-de-Dependencia.csproj", "{2EED358A-DDFB-475F-87C9-44F5EBE0B043}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20E74344-5807-4ECE-AA29-2B40942B0BB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20E74344-5807-4ECE-AA29-2B40942B0BB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20E74344-5807-4ECE-AA29-2B40942B0BB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20E74344-5807-4ECE-AA29-2B40942B0BB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD6FEFE7-7543-412A-B11B-CA74D2D3F547}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD6FEFE7-7543-412A-B11B-CA74D2D3F547}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD6FEFE7-7543-412A-B11B-CA74D2D3F547}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD6FEFE7-7543-412A-B11B-CA74D2D3F547}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EED358A-DDFB-475F-87C9-44F5EBE0B043}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EED358A-DDFB-475F-87C9-44F5EBE0B043}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EED358A-DDFB-475F-87C9-44F5EBE0B043}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EED358A-DDFB-475F-87C9-44F5EBE0B043}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5DDE9C11-1187-4FD7-904D-8C3089DCF2EF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{20E74344-5807-4ECE-AA29-2B40942B0BB3} = {0EB90F83-231E-4D73-9C2D-2A0BC438B608}
+		{ECC14A1F-E0A9-4E74-8202-B74F41C18EB4} = {E4196500-8FF5-4BBA-8ACC-670DB7DDD402}
+		{DD6FEFE7-7543-412A-B11B-CA74D2D3F547} = {4FB28622-F99C-410D-8E06-11067043E0CB}
+		{2EED358A-DDFB-475F-87C9-44F5EBE0B043} = {F13A59F0-55F1-4DED-B095-8539C676A2A5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {98AB635C-4DFC-4783-8060-0C7F52CD6798}
+	EndGlobalSection
+EndGlobal
